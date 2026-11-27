@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# IDE / 编辑器
+.idea/
+.vscode/
+*.swp
+
+# Trae 内部规划文档
+.trae/
+
+# 打包产物
+build/
+dist/
+*.spec
+
+# 系统
+Thumbs.db
+desktop.ini
